@@ -6,27 +6,29 @@
 <meta name="theme-color" content="#173447">
 <title>場所記録アプリ</title>
 <style>
-:root{--ink:#173447;--muted:#687b87;--line:#dce5ea;--bg:#f4f7f9;--accent:#176b87;--soft:#eaf2f5;--danger:#a73535}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif}
-header{background:var(--ink);color:white;padding:20px 18px}header h1{font-size:21px;margin:0}main{max-width:720px;margin:auto;padding:16px 13px 48px}
-.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:13px}
-h2{font-size:16px;margin:0 0 12px}h3{font-size:14px;margin:15px 0 6px}
-button,.btn{border:0;border-radius:10px;padding:12px 14px;background:var(--accent);color:white;font-size:14px;font-weight:650;cursor:pointer;display:inline-block;text-align:center}
-button.secondary,.btn.secondary{background:var(--soft);color:var(--ink)}button.danger{background:#fff0f0;color:var(--danger);border:1px solid #f0cccc}button:disabled{opacity:.5}
-input[type=text],textarea{width:100%;border:1px solid #cbd6dd;border-radius:9px;padding:11px;font:inherit;font-size:14px;background:white;color:var(--ink)}textarea{min-height:72px}
-label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
-.stack{display:grid;gap:9px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{flex:1}.row .fit{flex:0 0 auto}
-.sub,.status{font-size:12px;color:var(--muted);line-height:1.65}.status{margin-top:9px;white-space:pre-line}
-.record{border:1px solid var(--line);border-radius:11px;padding:13px;margin-top:10px}.record h3{font-size:15px;margin:0 0 5px}.meta{font-size:12px;color:var(--muted);line-height:1.65}
-.badge{display:inline-block;background:#e7f1f5;color:#17546a;border-radius:20px;padding:3px 8px;font-size:10px;margin:5px 4px 0 0}
-.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:8px;margin-top:10px}.photo{border:1px solid var(--line);border-radius:9px;overflow:hidden}.photo img{width:100%;height:100px;object-fit:cover;display:block}.photo div{font-size:10px;padding:6px;line-height:1.4;overflow-wrap:anywhere}
-.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.actions button{font-size:12px;padding:9px 10px}.empty{font-size:13px;color:var(--muted);padding:12px 0}
-.hidden{display:none!important}.notice{background:#fff8e9;border:1px solid #f0dfb8;border-radius:10px;padding:11px;font-size:12px;line-height:1.65;color:#624b1b}
-.spec-section{border-top:1px solid var(--line);padding:11px 0}.spec-section:first-of-type{border-top:0}.spec-section h3{margin:0 0 5px}.spec-section p,.spec-section li{font-size:13px;line-height:1.7;color:#405662}.spec-section ul{padding-left:20px;margin:5px 0}
-#precisionPanel{background:#f0f7fa;border:1px solid #cfe1e9;border-radius:10px;padding:12px;margin-top:12px}
-.big{font-size:22px;font-weight:700;margin:5px 0}
-footer{text-align:center;color:var(--muted);font-size:11px;padding:8px}
-dialog{border:0;border-radius:14px;max-width:520px;width:calc(100% - 28px);padding:18px;box-shadow:0 12px 45px #0003}dialog::backdrop{background:#10232f88}
+ :root{--ink:#101820;--muted:#202830;--line:#66727c;--bg:#ffffff;--accent:#003f73;--soft:#e8eef3;--danger:#8b0000}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-size:19px;line-height:1.6}
+header{background:#102b43;color:white;padding:22px 18px}header h1{font-size:29px;margin:0;font-weight:800}main{max-width:760px;margin:auto;padding:18px 14px 52px}
+.card{background:#fff;border:2px solid #263746;border-radius:14px;padding:18px;margin-bottom:16px}
+h2{font-size:24px;margin:0 0 15px;font-weight:800}h3{font-size:21px;margin:16px 0 8px;font-weight:800}
+button,.btn{border:2px solid #00385f;border-radius:12px;padding:16px 17px;min-height:58px;background:var(--accent);color:white;font-size:20px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-align:center;line-height:1.35}
+button.secondary,.btn.secondary{background:#fff;color:#102b43;border:2px solid #102b43}button.danger{background:#fff;color:#800000;border:2px solid #800000}button:disabled{opacity:.65}
+input[type=text],input[type=date],textarea{width:100%;border:2px solid #263746;border-radius:10px;padding:14px;font:inherit;font-size:19px;background:white;color:#101820;min-height:56px}textarea{min-height:90px}
+label{display:block;font-size:19px;font-weight:800;margin:14px 0 7px}
+.stack{display:grid;gap:12px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row>*{flex:1}.row .fit{flex:0 0 auto}
+.sub,.status{font-size:17px;color:#202830;line-height:1.65}.status{margin-top:10px;white-space:pre-line}
+.record{border:2px solid #263746;border-radius:13px;padding:16px;margin-top:14px}.record h3{font-size:23px;margin:0 0 7px}.meta{font-size:17px;color:#202830;line-height:1.65}
+.coord-box{background:#f1f5f8;border:2px solid #263746;border-radius:11px;padding:13px;margin-top:12px}.coord-line{font-size:19px;line-height:1.8;font-weight:650;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.coord-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:11px}.coord-actions button{font-size:18px;padding:13px;flex:1 1 190px}
+.badge{display:inline-block;background:#e4edf4;color:#102b43;border:1px solid #102b43;border-radius:20px;padding:5px 10px;font-size:16px;font-weight:750;margin:7px 5px 0 0}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:12px}.photo{border:2px solid #263746;border-radius:10px;overflow:hidden;background:#fff;cursor:pointer}.photo img{width:100%;height:130px;object-fit:cover;display:block}.photo div{font-size:17px;font-weight:750;padding:9px;line-height:1.5;overflow-wrap:anywhere;color:#101820}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}.actions button{font-size:17px;padding:13px;flex:1 1 190px}.empty{font-size:18px;color:#202830;padding:14px 0}
+.hidden{display:none!important}.notice{background:#fff8e9;border:2px solid #624b1b;border-radius:10px;padding:13px;font-size:17px;line-height:1.65;color:#30230c}
+.spec-section{border-top:2px solid var(--line);padding:14px 0}.spec-section:first-of-type{border-top:0}.spec-section h3{margin:0 0 7px}.spec-section p,.spec-section li{font-size:17px;line-height:1.75;color:#202830}.spec-section ul,.spec-section ol{padding-left:22px;margin:7px 0}
+#precisionPanel{background:#f0f7fa;border:2px solid #263746;border-radius:11px;padding:14px;margin-top:13px}.big{font-size:25px;font-weight:800;margin:7px 0}
+footer{text-align:center;color:#202830;font-size:16px;padding:10px}
+dialog{border:2px solid #102b43;border-radius:15px;max-width:560px;width:calc(100% - 24px);padding:20px;box-shadow:0 12px 45px #0005}dialog::backdrop{background:#10232fcc}
+#photoPreview{max-width:100%;max-height:55vh;display:block;margin:12px auto;border:2px solid #263746;border-radius:8px} .search-fields{display:grid;gap:10px;margin-bottom:12px}
+.folderbar{display:grid;gap:10px;margin:12px 0}.folderlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:9px}.folderitem{background:#edf3f7;color:#102b43;border:2px solid #102b43;border-radius:11px;padding:12px;font-size:18px;font-weight:800;text-align:left;min-height:62px}.folderitem.active{background:#003f73;color:#fff}.record-tools{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.record-tools select,.sort-select{min-height:54px;border:2px solid #263746;border-radius:10px;padding:10px;font:inherit;font-size:17px;background:#fff;color:#101820}.checkline{display:flex;align-items:center;gap:10px;font-size:18px;margin-top:10px}.checkline input{width:25px;height:25px}
 </style>
 </head>
 <body>
@@ -56,7 +58,14 @@ dialog{border:0;border-radius:14px;max-width:520px;width:calc(100% - 28px);paddi
 
   <section class="card">
     <h2>保存済みの場所</h2>
-    <div class="row"><input id="search" type="text" placeholder="場所名・メモで検索"><button id="refresh" class="secondary fit">更新</button></div>
+    <div class="folderbar">
+      <div class="row"><button id="newFolder">＋ 新規フォルダ</button><button id="newSubFolder" class="secondary">＋ この中にフォルダ</button></div>
+      <div id="folderNav" class="folderlist"></div>
+      <div class="row"><button id="renameFolder" class="secondary">フォルダ名変更</button><button id="deleteFolder" class="danger">フォルダ削除</button></div>
+      <div class="row"><label class="checkline"><input type="checkbox" id="favoritesOnly"> お気に入りだけ表示</label><select id="sortOrder" class="sort-select" aria-label="並べ替え"><option value="new">新しい順</option><option value="old">古い順</option><option value="name">名前順</option></select></div>
+      <div class="row"><button id="bulkMove" class="secondary">選択した場所を移動</button><button id="selectAll" class="secondary">表示中を全選択</button></div>
+    </div>
+    <div class="search-fields"><label for="search">場所名・メモで検索</label><input id="search" type="text" placeholder="キーワードを入力"><label for="searchDate">日付で検索</label><input id="searchDate" type="date"><div class="row"><button id="clearSearch" class="secondary">検索条件をクリア</button><button id="refresh" class="secondary">更新</button></div></div>
     <div id="records"><div class="empty">まだ場所の記録がありません。</div></div>
   </section>
 
@@ -66,11 +75,18 @@ dialog{border:0;border-radius:14px;max-width:520px;width:calc(100% - 28px);paddi
   <section class="card">
     <details>
       <summary style="cursor:pointer;font-size:14px;font-weight:650">バックアップ・復元</summary>
-      <div class="row" style="margin-top:12px">
-        <button id="backup">全データをバックアップ</button>
-        <label class="btn secondary fit" for="restoreFile" style="margin:0">復元</label>
-        <input id="restoreFile" class="hidden" type="file" accept="application/json,.json">
+      <p class="sub">保存した場所を、ほかの端末でも見られるファイルとして出力できます。</p>
+      <label for="exportScope">出力する範囲</label>
+      <select id="exportScope" class="sort-select" style="width:100%"><option value="all">すべてのフォルダ・場所</option><option value="current">現在開いているフォルダだけ</option></select>
+      <div class="stack" style="margin-top:12px">
+        <button id="exportTxt" class="secondary">TXT形式（テキスト）</button>
+        <button id="exportMd" class="secondary">MD形式（Markdown）</button>
+        <button id="exportHtml">HTML形式（写真込み・ブラウザ閲覧）</button>
+        <button id="backup">JSON形式（アプリ復元用・完全バックアップ）</button>
       </div>
+      <hr style="margin:18px 0;border:0;border-top:2px solid #66727c">
+      <label class="btn secondary" for="restoreFile" style="width:100%;margin:0">JSONバックアップから復元</label>
+      <input id="restoreFile" class="hidden" type="file" accept="application/json,.json">
       <div class="status" id="backupStatus"></div>
     </details>
   </section>
@@ -83,15 +99,20 @@ dialog{border:0;border-radius:14px;max-width:520px;width:calc(100% - 28px);paddi
     <div class="spec-section"><h3>2. GPS精度優先モード</h3><ul><li>iPhoneに高精度の位置情報取得を要求します。</li><li>最大45秒間、位置情報を複数回測定します。</li><li>測定回数、現在の精度、最もよい精度を表示します。</li><li>取得した測定値のうち、精度の数値（誤差の目安）が最小のものを選んで保存できます。</li></ul><p>測定を重ねても精度が必ず向上するわけではありません。屋内・地下・高層建物の近くでは誤差が大きくなる場合があります。表示される精度は端末・OSが示す推定値で、正確さを保証するものではありません。</p></div>
     <div class="spec-section"><h3>3. 現地で撮影した写真</h3><p>場所の記録後、「現地写真を追加」から写真を追加します。複数枚に対応します。</p></div>
     <div class="spec-section"><h3>4. あとから追加する写真</h3><p>保存済みの場所を選び、「あとから写真を追加」から写真を追加します。写真は場所の記録に紐づけて保存され、現地撮影の写真とは別に分類されます。</p></div>
-    <div class="spec-section"><h3>5. 写真の位置情報・撮影日時</h3><p>写真は再圧縮・加工せず、選択した元ファイルを保存します。写真にEXIF情報が含まれている場合、撮影日時やGPS情報を表示します。現在の画面上のEXIF読み取りはJPEGを対象としています。HEICなどの形式でも元ファイル自体は保存しますが、EXIF情報を表示できない場合があります。iPhoneのカメラ設定や共有方法によって、写真に位置情報が含まれないことがあります。</p></div>
+    <div class="spec-section"><h3>5. 写真の位置情報・撮影日時</h3><p>写真は再圧縮・加工せず、選択した元ファイルを保存します。写真一覧には撮影区分（現地撮影・後から追加）と撮影日時だけを表示します。その他の写真情報は写真をタップすると確認できます。現在の画面上のEXIF読み取りはJPEGを対象としています。HEICなどの形式でも元ファイル自体は保存しますが、EXIF情報を表示できない場合があります。iPhoneのカメラ設定や共有方法によって、写真に位置情報が含まれないことがあります。</p></div>
     <div class="spec-section"><h3>6. プライバシーと保存先</h3><p>場所・メモ・写真は、このブラウザのIndexedDBに保存します。アプリから外部サーバーへ写真・GPS・メモを送信する機能はありません。GitHub Pagesにはアプリのプログラムのみを置きます。公開URLを知る人はアプリ自体を開けますが、端末内の保存データをそのURLから直接読むことはできません。ただし、端末や同じブラウザプロファイルを操作できる人には閲覧される可能性があります。</p></div>
-    <div class="spec-section"><h3>7. バックアップ・復元</h3><p>場所・メモ・写真をJSONファイルにまとめてバックアップできます。写真の元データも含まれるため、ファイルサイズが大きくなる場合があります。バックアップには個人の位置情報が含まれるため、安全な場所に保管してください。</p></div>
-    <div class="spec-section"><h3>8. データの注意点</h3><ul><li>ブラウザの履歴・サイトデータの消去、端末故障などでデータが失われる可能性があります。定期的にバックアップしてください。</li><li>Safariとホーム画面に追加したWebアプリで、保存領域が異なる場合があります。同じ起動方法を使ってください。</li><li>Appleマップで開く操作をすると、選択した場所の座標がAppleマップに渡されます。</li><li>このアプリにはログイン認証機能はありません。端末の画面ロックを利用してください。</li></ul></div>
+    <div class="spec-section"><h3>7. バックアップの種類</h3><ul><li><b>TXT：</b>どの端末でも開きやすい、シンプルな文字情報です。</li><li><b>MD：</b>見出しや箇条書きで整理した文字情報です。Markdown対応アプリで読みやすく表示できます。</li><li><b>HTML：</b>ブラウザで開ける閲覧用ファイルです。写真もファイル内に含めるため、HTMLファイル1つを別の端末へ移して閲覧できます。</li><li><b>JSON：</b>写真・場所・フォルダなどを含むアプリ復元用の完全バックアップです。</li></ul><p>TXT・MDは写真そのものを含まず、写真のファイル名などを記載します。HTMLとJSONは写真を含むため、データ量に応じてファイルが大きくなります。</p></div>
+    <div class="spec-section"><h3>8. バックアップの手順</h3><ol><li>「バックアップ・復元」を開きます。</li><li>「出力する範囲」で、すべてか、現在開いているフォルダだけかを選びます。</li><li>希望する形式のボタンを押します。</li><li>端末の保存画面が出たら、保存先を選びます。</li></ol><p>アプリに戻して復元できるのはJSON形式です。復元時はJSONファイルを選択してください。</p></div>
+    <div class="spec-section"><h3>9. ほかのアプリへの移行</h3><p>場所名・メモ・日時・緯度経度・フォルダ構成などをTXTやMDで取り出せます。HTMLは写真を含めて別の端末や媒体で閲覧できます。JSONはこのアプリへの復元に使えます。将来ほかのアプリへ移行するときは、TXT・MD・JSONの情報を新しいアプリに取り込む、または変換するための元データとして利用できます。ただし、移行先アプリが対応する項目や形式によっては、追加の変換作業が必要です。</p><p>このため、定期的にJSONを保管し、必要に応じてHTMLやMDも保存しておくことをおすすめします。</p></div>
+    <div class="spec-section"><h3>10. フォルダ・整理機能</h3><p>フォルダを作成し、場所を個別または一括で移動できます。フォルダ名の変更、フォルダ削除（場所は未分類に戻す）、2階層までのサブフォルダ、お気に入り、名前順・日時順の並べ替えに対応します。フォルダとお気に入り情報もバックアップ・復元の対象です。</p></div>
+    <div class="spec-section"><h3>11. データの注意点</h3><ul><li>ブラウザの履歴・サイトデータの消去、端末故障などでデータが失われる可能性があります。定期的にバックアップしてください。</li><li>Safariとホーム画面に追加したWebアプリで、保存領域が異なる場合があります。同じ起動方法を使ってください。</li><li>GoogleマップまたはAppleマップで開く操作をすると、選択した場所の緯度・経度が各地図サービスに渡されます。</li><li>「コピー」ボタンでは、緯度と経度を「緯度, 経度」の形式でコピーできます。</li><li>このアプリにはログイン認証機能はありません。端末の画面ロックを利用してください。</li></ul></div>
   </section>
 </section>
 <footer>記録データは利用中のブラウザ内に保存されます。</footer>
 </main>
 
+<dialog id="mapDialog"><h2>地図アプリを選択</h2><div class="stack"><button id="openGoogle">Googleマップで開く</button><button id="openApple" class="secondary">Appleマップで開く</button><button id="closeMap" class="secondary">キャンセル</button></div></dialog>
+<dialog id="photoDetailDialog"><h2>写真の詳細</h2><img id="photoPreview" alt="選択した写真"><div id="photoDetailText" class="status"></div><button id="closePhotoDetail" class="secondary" style="width:100%;margin-top:12px">閉じる</button></dialog>
 <dialog id="photoDialog">
 <h2 id="dialogTitle">写真を追加</h2><p class="sub">写真の元ファイルを加工せず保存します。</p>
 <label for="photoFiles">写真を選択（複数可）</label><input id="photoFiles" type="file" accept="image/*" multiple style="width:100%;font-size:12px;margin-top:5px">
@@ -100,16 +121,20 @@ dialog{border:0;border-radius:14px;max-width:520px;width:calc(100% - 28px);paddi
 </dialog>
 
 <script>
-const DB_NAME='private-place-records',STORE='places';let db,activeRecordId=null,activePhotoKind='later';
+const DB_NAME='private-place-records',STORE='places',FOLDER_STORE='folders';let db,activeRecordId=null,activePhotoKind='later',mapTarget=null,currentFolderId='all';
 const $=id=>document.getElementById(id);
-function openDB(){return new Promise((resolve,reject)=>{const q=indexedDB.open(DB_NAME,2);q.onupgradeneeded=()=>{if(!q.result.objectStoreNames.contains(STORE))q.result.createObjectStore(STORE,{keyPath:'id'})};q.onsuccess=()=>{db=q.result;resolve(db)};q.onerror=()=>reject(q.error)})}
+function openDB(){return new Promise((resolve,reject)=>{const q=indexedDB.open(DB_NAME,3);q.onupgradeneeded=()=>{if(!q.result.objectStoreNames.contains(STORE))q.result.createObjectStore(STORE,{keyPath:'id'});if(!q.result.objectStoreNames.contains(FOLDER_STORE))q.result.createObjectStore(FOLDER_STORE,{keyPath:'id'})};q.onsuccess=()=>{db=q.result;resolve(db)};q.onerror=()=>reject(q.error)})}
 function store(mode='readonly'){return db.transaction(STORE,mode).objectStore(STORE)}
+function folderStore(mode='readonly'){return db.transaction(FOLDER_STORE,mode).objectStore(FOLDER_STORE)}
+function allFolders(){return new Promise((r,j)=>{const q=folderStore().getAll();q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)})}
+function putFolder(x){return new Promise((r,j)=>{const q=folderStore('readwrite').put(x);q.onsuccess=()=>r();q.onerror=()=>j(q.error)})}
+function delFolder(id){return new Promise((r,j)=>{const q=folderStore('readwrite').delete(id);q.onsuccess=()=>r();q.onerror=()=>j(q.error)})}
 function allRecords(){return new Promise((r,j)=>{const q=store().getAll();q.onsuccess=()=>r(q.result.sort((a,b)=>b.createdAt-a.createdAt));q.onerror=()=>j(q.error)})}
 function put(x){return new Promise((r,j)=>{const q=store('readwrite').put(x);q.onsuccess=()=>r();q.onerror=()=>j(q.error)})}
 function del(id){return new Promise((r,j)=>{const q=store('readwrite').delete(id);q.onsuccess=()=>r();q.onerror=()=>j(q.error)})}
 const fmt=t=>new Date(t).toLocaleString('ja-JP'),uid=()=>crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random();
 function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-async function createRecord(pos){const r={id:uid(),createdAt:Date.now(),name:$('placeName').value.trim(),memo:$('placeMemo').value.trim(),location:pos?{lat:pos.coords.latitude,lon:pos.coords.longitude,accuracy:pos.coords.accuracy,timestamp:pos.timestamp}:null,photos:[]};await put(r);$('placeName').value='';$('placeMemo').value='';$('gpsStatus').textContent=pos?`記録しました。GPS精度の目安：±${Math.round(pos.coords.accuracy)}m`:'GPSなしで取得しました。';await render()}
+async function createRecord(pos){const r={id:uid(),createdAt:Date.now(),name:$('placeName').value.trim(),memo:$('placeMemo').value.trim(),location:pos?{lat:pos.coords.latitude,lon:pos.coords.longitude,accuracy:pos.coords.accuracy,timestamp:pos.timestamp}:null,photos:[],folderId:currentFolderId!=='all'&&currentFolderId!=='unfiled'?currentFolderId:null,favorite:false};await put(r);$('placeName').value='';$('placeMemo').value='';$('gpsStatus').textContent=pos?`記録しました。GPS精度の目安：±${Math.round(pos.coords.accuracy)}m`:'GPSなしで取得しました。';await render()}
 $('getLocation').onclick=()=>{if(!navigator.geolocation){$('gpsStatus').textContent='このブラウザでは位置情報を利用できません。';return}const b=$('getLocation');b.disabled=true;$('gpsStatus').textContent='現在地を取得しています…';navigator.geolocation.getCurrentPosition(async p=>{try{await createRecord(p)}catch(e){$('gpsStatus').textContent='保存に失敗：'+e.message}finally{b.disabled=false}},e=>{$('gpsStatus').textContent='位置情報を取得できません：'+e.message+'。「GPSなしで取得」を選ぶこともできます。';b.disabled=false},{enableHighAccuracy:true,maximumAge:0,timeout:30000})};
 $('manualRecord').onclick=async()=>{try{await createRecord(null)}catch(e){$('gpsStatus').textContent='保存に失敗：'+e.message}};
 
@@ -125,14 +150,64 @@ function readExif(blob){return new Promise(resolve=>{if(blob.type!=='image/jpeg'
 function addPhotos(id,kind){activeRecordId=id;activePhotoKind=kind;$('dialogTitle').textContent=kind==='onsite'?'現地で撮影した写真を追加':'あとから撮影した写真を追加';$('photoFiles').value='';$('photoStatus').textContent='';$('photoDialog').showModal()}
 $('closeDialog').onclick=()=>$('photoDialog').close();
 $('savePhotos').onclick=async()=>{const files=[...$('photoFiles').files];if(!files.length){$('photoStatus').textContent='写真を選択してください。';return}const b=$('savePhotos');b.disabled=true;try{const rs=await allRecords(),r=rs.find(x=>x.id===activeRecordId);if(!r)throw Error('場所記録が見つかりません');r.photos=r.photos||[];for(const f of files){if(!f.type.startsWith('image/'))continue;$('photoStatus').textContent='写真を確認中：'+f.name;const ex=await readExif(f);r.photos.push({id:uid(),kind:activePhotoKind,name:f.name,type:f.type||'application/octet-stream',blob:f,size:f.size,addedAt:Date.now(),exifDate:ex.date,photoGps:ex.gps})}await put(r);$('photoStatus').textContent='写真を追加しました。';await render();setTimeout(()=>$('photoDialog').close(),500)}catch(e){$('photoStatus').textContent='追加に失敗：'+e.message}finally{b.disabled=false}};
-async function render(){const rs=await allRecords(),q=$('search').value.toLowerCase();const filtered=rs.filter(r=>(r.name+' '+r.memo).toLowerCase().includes(q));$('records').innerHTML=filtered.length?'':'<div class="empty">該当する記録はありません。</div>';for(const r of filtered){const pics=r.photos||[],el=document.createElement('article');el.className='record';const loc=r.location?`緯度 ${r.location.lat.toFixed(6)} / 経度 ${r.location.lon.toFixed(6)}<br>記録時の精度目安：±${Math.round(r.location.accuracy)}m`:'GPS位置情報なし';el.innerHTML=`<h3>${esc(r.name||'名前のない場所')}</h3><div class="meta">記録日時：${fmt(r.createdAt)}<br>${loc}</div>${r.memo?`<p class="sub">${esc(r.memo)}</p>`:''}<span class="badge">現地撮影 ${pics.filter(p=>p.kind==='onsite').length}枚</span><span class="badge">あとから追加 ${pics.filter(p=>p.kind==='later').length}枚</span><div class="photos"></div><div class="actions"><button data-a="onsite">現地写真を追加</button><button data-a="later" class="secondary">あとから写真を追加</button><button data-a="map" class="secondary">地図で開く</button><button data-a="edit" class="secondary">編集</button><button data-a="delete" class="danger">削除</button></div>`;const grid=el.querySelector('.photos');for(const p of pics){const box=document.createElement('div');box.className='photo';const img=document.createElement('img'),url=URL.createObjectURL(p.blob);img.src=url;img.onload=()=>URL.revokeObjectURL(url);const info=document.createElement('div');info.innerHTML=`<b>${p.kind==='onsite'?'現地撮影':'あとから追加'}</b><br>${esc(p.name)}<br>${p.exifDate?'撮影：'+esc(p.exifDate)+'<br>':''}${p.photoGps?`写真GPS：${p.photoGps.lat.toFixed(5)}, ${p.photoGps.lon.toFixed(5)}`:'写真GPS：未確認'}<br>${Math.round((p.size||0)/1024)}KB`;box.append(img,info);grid.append(box)}el.querySelectorAll('button').forEach(btn=>btn.onclick=async()=>{const a=btn.dataset.a;if(a==='onsite'||a==='later')addPhotos(r.id,a);if(a==='map'){if(r.location)window.open(`https://maps.apple.com/?ll=${r.location.lat},${r.location.lon}`,'_blank');else alert('この記録にはGPS位置情報がありません。')}if(a==='edit'){const n=prompt('場所の名前',r.name||'');if(n===null)return;const m=prompt('メモ',r.memo||'');if(m===null)return;r.name=n;r.memo=m;await put(r);render()}if(a==='delete'&&confirm('この場所と登録写真をすべて削除します。よろしいですか？')){await del(r.id);render()}});$('records').append(el)}}
-$('search').oninput=render;$('refresh').onclick=render;
+async function render(){
+ const [rs,folders]=await Promise.all([allRecords(),allFolders()]);
+ const q=$('search').value.trim().toLowerCase(),date=$('searchDate').value,onlyFav=$('favoritesOnly').checked,sort=$('sortOrder').value;
+ const childFolders=folders.filter(f=>f.parentId===(currentFolderId==='all'||currentFolderId==='unfiled'?null:currentFolderId));
+ const nav=$('folderNav');nav.innerHTML='';
+ const parentFolder=folders.find(f=>f.id===currentFolderId);const navItems=[{id:'all',name:'すべての場所',count:rs.length},{id:'unfiled',name:'未分類',count:rs.filter(r=>!r.folderId).length},...(parentFolder?[{id:parentFolder.parentId||'all',name:'← '+(parentFolder.parentId?(folders.find(x=>x.id===parentFolder.parentId)?.name||'親フォルダ'):'フォルダ一覧'),count:''}]:[]),...childFolders.map(f=>({id:f.id,name:'📁 '+f.name,count:rs.filter(r=>r.folderId===f.id).length}))];
+ navItems.forEach(f=>{const b=document.createElement('button');b.className='folderitem'+(currentFolderId===f.id?' active':'');b.textContent=`${f.name}\n${f.count}件`;b.onclick=()=>{currentFolderId=f.id;render()};nav.append(b)});
+ const selectedFolder=folders.find(f=>f.id===currentFolderId);$('renameFolder').disabled=!selectedFolder;$('deleteFolder').disabled=!selectedFolder;$('newSubFolder').disabled=!!selectedFolder&&(!!selectedFolder.parentId||folders.some(f=>f.parentId===selectedFolder.id));
+ let filtered=rs.filter(r=>{const folderMatch=currentFolderId==='all'||(currentFolderId==='unfiled'?!r.folderId:r.folderId===currentFolderId);const textMatch=(r.name+' '+r.memo).toLowerCase().includes(q);const day=new Date(r.createdAt).toLocaleDateString('sv-SE');return folderMatch&&textMatch&&(!date||day===date)&&(!onlyFav||r.favorite)});
+ if(sort==='old')filtered.sort((a,b)=>a.createdAt-b.createdAt);else if(sort==='name')filtered.sort((a,b)=>(a.name||'').localeCompare(b.name||'','ja'));else filtered.sort((a,b)=>b.createdAt-a.createdAt);
+ $('records').innerHTML=filtered.length?'':'<div class="empty">該当する記録はありません。</div>';
+ for(const r of filtered){const pics=r.photos||[],el=document.createElement('article');el.className='record';const loc=r.location?`<div class="coord-box"><div class="coord-line"><b>緯度：</b>${r.location.lat.toFixed(6)}<br><b>経度：</b>${r.location.lon.toFixed(6)}<br><span>記録時の精度目安：±${Math.round(r.location.accuracy)}m</span></div><div class="coord-actions"><button data-a="copy" class="secondary">緯度・経度をコピー</button><button data-a="map">地図で開く</button></div></div>`:'<div class="meta">位置情報なし</div>';
+ const folderOptions='<option value="">未分類</option>'+folders.map(f=>`<option value="${esc(f.id)}" ${r.folderId===f.id?'selected':''}>${esc(f.parentId?'└ '+(folders.find(x=>x.id===f.parentId)?.name||'')+' / '+f.name:f.name)}</option>`).join('');
+ el.innerHTML=`<label class="checkline"><input type="checkbox" class="recordCheck" value="${esc(r.id)}"> 一括移動で選択</label><h3>${esc(r.name||'名前のない場所')} ${r.favorite?'★':''}</h3><div class="meta">記録日時：${fmt(r.createdAt)}　／　${r.favorite?'お気に入り':'通常'}</div>${loc}${r.memo?`<p class="sub">${esc(r.memo)}</p>`:''}<span class="badge">現地撮影 ${pics.filter(p=>p.kind==='onsite').length}枚</span><span class="badge">あとから追加 ${pics.filter(p=>p.kind==='later').length}枚</span><div class="photos"></div><div class="record-tools"><select class="moveTarget" aria-label="移動先">${folderOptions}</select><button data-a="move" class="secondary">この場所を移動</button></div><div class="actions"><button data-a="onsite">現地写真を追加</button><button data-a="later" class="secondary">あとから写真を追加</button><button data-a="favorite" class="secondary">${r.favorite?'★ お気に入り解除':'☆ お気に入り'}</button><button data-a="edit" class="secondary">編集</button><button data-a="delete" class="danger">削除</button></div>`;
+ const grid=el.querySelector('.photos');for(const p of pics){const box=document.createElement('div');box.className='photo';const img=document.createElement('img'),url=URL.createObjectURL(p.blob);img.src=url;img.onload=()=>URL.revokeObjectURL(url);const info=document.createElement('div');const dateText=p.exifDate?formatExifDate(p.exifDate):'撮影日時：不明';info.innerHTML=`<b>${p.kind==='onsite'?'現地撮影':'後から追加'}</b><br>${esc(dateText)}`;box.append(img,info);box.onclick=()=>showPhotoDetails(p);grid.append(box)}
+ el.querySelectorAll('button').forEach(btn=>btn.onclick=async()=>{const a=btn.dataset.a;if(a==='onsite'||a==='later')addPhotos(r.id,a);if(a==='move'){r.folderId=el.querySelector('.moveTarget').value||null;await put(r);render()}if(a==='favorite'){r.favorite=!r.favorite;await put(r);render()}if(a==='copy'&&r.location){const text=`${r.location.lat.toFixed(6)}, ${r.location.lon.toFixed(6)}`;try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(text)}else{const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.append(ta);ta.select();const ok=document.execCommand('copy');ta.remove();if(!ok)throw Error('コピーできませんでした')}btn.textContent='コピーしました';setTimeout(()=>{btn.textContent='緯度・経度をコピー'},1800)}catch(e){alert('コピーできませんでした。ブラウザの権限をご確認ください')}}if(a==='map'&&r.location){mapTarget=r.location;$('mapDialog').showModal()}if(a==='edit'){const n=prompt('場所の名前',r.name||'');if(n===null)return;const m=prompt('メモ',r.memo||'');if(m===null)return;r.name=n;r.memo=m;await put(r);render()}if(a==='delete'&&confirm('この場所と登録写真をすべて削除します。よろしいですか？')){await del(r.id);render()}});$('records').append(el)
+ }
+}
+
+$('newFolder').onclick=async()=>{const name=prompt('新しいフォルダ名');if(name===null)return;const n=name.trim();if(!n)return alert('フォルダ名を入力してください。');const fs=await allFolders();if(fs.some(f=>f.parentId===null&&f.name===n))return alert('同じ階層に同じ名前のフォルダがあります。');await putFolder({id:uid(),name:n,parentId:null,createdAt:Date.now()});currentFolderId='all';render()};
+$('newSubFolder').onclick=async()=>{if(currentFolderId==='all'||currentFolderId==='unfiled')return alert('先に親フォルダを開いてください。');const fs=await allFolders();if(fs.some(f=>f.parentId===currentFolderId))return alert('このフォルダには、すでに子フォルダがあります。');const name=prompt('新しいフォルダ名');if(name===null)return;const n=name.trim();if(!n)return alert('フォルダ名を入力してください。');if(fs.some(f=>f.parentId===currentFolderId&&f.name===n))return alert('同じ名前のフォルダがあります。');const id=uid();await putFolder({id,name:n,parentId:currentFolderId,createdAt:Date.now()});currentFolderId=id;render()};
+$('renameFolder').onclick=async()=>{const fs=await allFolders(),f=fs.find(x=>x.id===currentFolderId);if(!f)return;const n=prompt('新しいフォルダ名',f.name);if(n===null)return;if(!n.trim())return alert('フォルダ名を入力してください。');f.name=n.trim();await putFolder(f);render()};
+$('deleteFolder').onclick=async()=>{const fs=await allFolders(),f=fs.find(x=>x.id===currentFolderId);if(!f)return;const rs=await allRecords(),children=fs.filter(x=>x.parentId===f.id);if(children.length)return alert('先に中のフォルダを削除または移動してください。');const count=rs.filter(r=>r.folderId===f.id).length;const mode=prompt(`「${f.name}」を削除します。\n1：フォルダだけ削除し、中の場所は未分類にする（${count}件）\n2：キャンセル\n\n番号を入力してください。`,'1');if(mode!=='1')return;for(const r of rs)if(r.folderId===f.id){r.folderId=null;await put(r)}await delFolder(f.id);currentFolderId='all';render()};
+$('bulkMove').onclick=async()=>{const ids=[...document.querySelectorAll('.recordCheck:checked')].map(x=>x.value);if(!ids.length)return alert('移動する場所にチェックを付けてください。');const fs=await allFolders();const menu=['未分類',...fs.map(f=>f.name+(f.parentId?'（サブフォルダ）':''))];const choice=prompt('移動先を番号で選択してください。\n'+menu.map((x,i)=>`${i+1}：${x}`).join('\n'));if(choice===null)return;const ix=Number(choice)-1;if(!Number.isInteger(ix)||ix<0||ix>=menu.length)return alert('番号が正しくありません。');const target=ix===0?null:fs[ix-1].id;const rs=await allRecords();for(const r of rs)if(ids.includes(r.id)){r.folderId=target;await put(r)}render()};
+$('selectAll').onclick=()=>{const boxes=[...document.querySelectorAll('.recordCheck')],all=boxes.length&&boxes.every(x=>x.checked);boxes.forEach(x=>x.checked=!all);$('selectAll').textContent=all?'表示中を全選択':'選択を解除'};
+$('favoritesOnly').onchange=render;$('sortOrder').onchange=render;
+
+function formatExifDate(s){const m=String(s).match(/^(\d{4}):(\d{2}):(\d{2})[ T](\d{2}:\d{2}:\d{2})/);return m?`${m[1]}年${Number(m[2])}月${Number(m[3])}日 ${m[4]}`:s}
+function showPhotoDetails(p){const url=URL.createObjectURL(p.blob);$('photoPreview').src=url;$('photoPreview').onload=()=>URL.revokeObjectURL(url);const rows=[`分類：${p.kind==='onsite'?'現地撮影':'後から追加'}`,`撮影日時：${p.exifDate?formatExifDate(p.exifDate):'記録なし'}`,`ファイル名：${p.name||'不明'}`,`ファイルサイズ：約${Math.round((p.size||0)/1024)}KB`,p.photoGps?`写真のGPS：${p.photoGps.lat.toFixed(6)}, ${p.photoGps.lon.toFixed(6)}`:'写真のGPS：記録なし'];$('photoDetailText').textContent=rows.join('\n');$('photoDetailDialog').showModal()}
+$('openGoogle').onclick=()=>{if(mapTarget)window.open(`https://www.google.com/maps/search/?api=1&query=${mapTarget.lat},${mapTarget.lon}`,'_blank','noopener');$('mapDialog').close()};$('openApple').onclick=()=>{if(mapTarget)window.open(`https://maps.apple.com/?ll=${mapTarget.lat},${mapTarget.lon}`,'_blank','noopener');$('mapDialog').close()};$('closeMap').onclick=()=>$('mapDialog').close();$('closePhotoDetail').onclick=()=>$('photoDetailDialog').close();
+$('search').oninput=render;$('searchDate').onchange=render;$('clearSearch').onclick=()=>{$('search').value='';$('searchDate').value='';render()};$('refresh').onclick=render;
 $('openSpecs').onclick=()=>{$('homePage').classList.add('hidden');$('specPage').classList.remove('hidden');window.scrollTo(0,0)};
 $('backHome').onclick=()=>{$('specPage').classList.add('hidden');$('homePage').classList.remove('hidden');window.scrollTo(0,0)};
 function blobURL(b){return new Promise((r,j)=>{const f=new FileReader();f.onload=()=>r(f.result);f.onerror=()=>j(f.error);f.readAsDataURL(b)})}
 function dataBlob(s){const [h,d]=s.split(','),mime=(h.match(/:(.*?);/)||[])[1]||'application/octet-stream',bin=atob(d),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return new Blob([a],{type:mime})}
-$('backup').onclick=async()=>{const b=$('backup');b.disabled=true;$('backupStatus').textContent='バックアップを作成中…';try{const rs=await allRecords(),out=[];for(const r of rs){const copy={...r,photos:[]};for(const p of r.photos||[]){const x={...p,data:await blobURL(p.blob)};delete x.blob;copy.photos.push(x)}out.push(copy)}const data={app:'場所記録アプリ',version:3,exportedAt:new Date().toISOString(),records:out},blob=new Blob([JSON.stringify(data)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='場所記録バックアップ-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('backupStatus').textContent=`${rs.length}件をバックアップしました。`}catch(e){$('backupStatus').textContent='失敗：'+e.message}finally{b.disabled=false}};
-$('restoreFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;$('backupStatus').textContent='復元中…';try{const d=JSON.parse(await f.text());if(!Array.isArray(d.records))throw Error('バックアップ形式が違います');for(const r of d.records){r.photos=(r.photos||[]).map(p=>{const x={...p,blob:dataBlob(p.data)};delete x.data;return x});await put(r)}await render();$('backupStatus').textContent=`${d.records.length}件を復元しました。同じIDの記録は上書きされます。`}catch(err){$('backupStatus').textContent='復元できません：'+err.message}e.target.value=''};
+async function exportSelection(){
+ const rs=await allRecords(),folders=await allFolders(),scope=$('exportScope').value;
+ if(scope==='current'&&(!currentFolderId||currentFolderId==='all'))throw Error('先に一覧で出力したいフォルダを開いてください。');
+ if(scope==='current'&&currentFolderId==='unfiled')return {records:rs.filter(r=>!r.folderId),folders:[],scope:'current',folderName:'未分類'};
+ if(scope==='current'){
+  const chosen=folders.find(f=>f.id===currentFolderId);if(!chosen)throw Error('出力するフォルダを選び直してください。');
+  const ids=new Set([chosen.id]);for(const f of folders)if(f.parentId===chosen.id)ids.add(f.id);
+  return {records:rs.filter(r=>ids.has(r.folderId)),folders:folders.filter(f=>ids.has(f.id)),scope:'current',folderName:chosen.name};
+ }
+ return {records:rs,folders,scope:'all'};
+}
+function safeFileName(s){return String(s).replace(/[\\/:*?"<>|]/g,'_').slice(0,80)}
+function downloadBlob(blob,name){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000)}
+function folderLabel(r,folders){const f=folders.find(x=>x.id===r.folderId);if(!f)return '未分類';if(f.parentId){const par=folders.find(x=>x.id===f.parentId);return (par?par.name+' / ':'')+f.name}return f.name}
+function plainRecord(r,folders){const loc=r.location?`緯度：${r.location.lat}\n経度：${r.location.lon}\nGPS精度の目安：±${Math.round(r.location.accuracy||0)}m`:'位置情報：なし';const photos=(r.photos||[]).map(p=>`- ${p.kind==='onsite'?'現地撮影':'後から追加'}：${p.name||'写真'}（撮影日時：${p.exifDate?formatExifDate(p.exifDate):'不明'}）`).join('\n')||'写真：なし';return `場所：${r.name||'名前のない場所'}\nフォルダ：${folderLabel(r,folders)}\n記録日時：${fmt(r.createdAt)}\n${loc}\nお気に入り：${r.favorite?'はい':'いいえ'}\nメモ：${r.memo||'なし'}\n写真：\n${photos}`}
+async function runTextExport(kind){const b=kind==='txt'?'exportTxt':'exportMd';$(b).disabled=true;$('backupStatus').textContent='ファイルを作成しています…';try{const x=await exportSelection(),title=x.scope==='current'?`場所記録_${x.folderName}`:'場所記録_全データ';let body;if(kind==='txt'){body=`場所記録アプリ 出力\n出力日時：${fmt(Date.now())}\n対象：${title}\n\n`+x.records.map((r,i)=>`【${i+1}】\n${plainRecord(r,x.folders)}`).join('\n\n--------------------\n\n')}else{body=`# 場所記録アプリ 出力\n\n- 出力日時：${fmt(Date.now())}\n- 対象：${title}\n- 件数：${x.records.length}件\n\n`+x.records.map((r,i)=>`## ${i+1}. ${r.name||'名前のない場所'}\n\n${plainRecord(r,x.folders).split('\n').slice(1).map(v=>'- '+v).join('\n')}`).join('\n\n')}
+downloadBlob(new Blob([body],{type:kind==='txt'?'text/plain;charset=utf-8':'text/markdown;charset=utf-8'}),`${safeFileName(title)}-${new Date().toISOString().slice(0,10)}.${kind}`);$('backupStatus').textContent=`${x.records.length}件を${kind.toUpperCase()}形式で出力しました。写真データは含まれません。`}catch(e){$('backupStatus').textContent='出力できません：'+e.message}finally{$(b).disabled=false}}
+$('exportTxt').onclick=()=>runTextExport('txt');$('exportMd').onclick=()=>runTextExport('md');
+$('exportHtml').onclick=async()=>{const b=$('exportHtml');b.disabled=true;$('backupStatus').textContent='写真を含むHTMLを作成しています…';try{const x=await exportSelection(),title=x.scope==='current'?`場所記録_${x.folderName}`:'場所記録_全データ',items=[];for(const r of x.records){const photos=[];for(const p of r.photos||[])photos.push({kind:p.kind,date:p.exifDate?formatExifDate(p.exifDate):'撮影日時：不明',name:p.name||'写真',src:await blobURL(p.blob)});items.push({name:r.name||'名前のない場所',folder:folderLabel(r,x.folders),created:fmt(r.createdAt),memo:r.memo||'',favorite:!!r.favorite,location:r.location||null,photos})}
+ const safe=JSON.stringify(items).replace(/</g,'\\u003c');const html=`<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><style>body{font:18px/1.7 system-ui,sans-serif;color:#101820;max-width:900px;margin:auto;padding:20px}h1{font-size:28px}article{border:2px solid #334;padding:16px;border-radius:12px;margin:18px 0}img{max-width:100%;max-height:360px;object-fit:contain;margin:8px;border:1px solid #777}.meta{color:#222}.photos{display:flex;flex-wrap:wrap;gap:8px}input{font:inherit;padding:10px;width:100%;box-sizing:border-box;border:2px solid #334;border-radius:8px}</style></head><body><h1>${esc(title)}</h1><p>出力日時：${fmt(Date.now())} ／ ${items.length}件</p><p>このファイルは単体で閲覧できます。写真もファイル内に含まれています。</p><label>検索<input id="q" placeholder="場所名・メモ・フォルダで検索"></label><div id="list"></div><script>const data=${safe};const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function draw(){const q=document.getElementById('q').value.toLowerCase();document.getElementById('list').innerHTML=data.filter(x=>(x.name+' '+x.memo+' '+x.folder).toLowerCase().includes(q)).map(x=>'<article><h2>'+esc(x.name)+(x.favorite?' ★':'')+'</h2><p class="meta">フォルダ：'+esc(x.folder)+' ／ 記録日時：'+esc(x.created)+'</p>'+(x.location?'<p>緯度：'+x.location.lat+' ／ 経度：'+x.location.lon+'<br><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+x.location.lat+','+x.location.lon+'">Googleマップで開く</a></p>':'<p>位置情報：なし</p>')+'<p>'+esc(x.memo)+'</p><div class="photos">'+x.photos.map(p=>'<div><img src="'+p.src+'" alt="'+esc(p.name)+'"><p>'+esc(p.kind==='onsite'?'現地撮影':'後から追加')+' ／ '+esc(p.date)+'<br>'+esc(p.name)+'</p></div>').join('')+'</div></article>').join('')||'<p>該当する記録はありません。</p>'}document.getElementById('q').addEventListener('input',draw);draw();<\/script></body></html>`;
+ downloadBlob(new Blob([html],{type:'text/html;charset=utf-8'}),`${safeFileName(title)}-${new Date().toISOString().slice(0,10)}.html`);$('backupStatus').textContent=`${x.records.length}件をHTML形式で出力しました。写真を含みます。ファイルが大きい場合は保存に時間がかかります。`}catch(e){$('backupStatus').textContent='HTML出力に失敗：'+e.message}finally{b.disabled=false}};
+$('backup').onclick=async()=>{const b=$('backup');b.disabled=true;$('backupStatus').textContent='JSONバックアップを作成中…';try{const rs=await allRecords(),folders=await allFolders(),out=[];for(const r of rs){const copy={...r,photos:[]};for(const p of r.photos||[]){const x={...p,data:await blobURL(p.blob)};delete x.blob;copy.photos.push(x)}out.push(copy)}const data={app:'場所記録アプリ',version:4,exportedAt:new Date().toISOString(),folders,records:out},blob=new Blob([JSON.stringify(data)],{type:'application/json'});downloadBlob(blob,'場所記録バックアップ-'+new Date().toISOString().slice(0,10)+'.json');$('backupStatus').textContent=`${rs.length}件をJSON形式でバックアップしました。写真・フォルダ情報を含みます。`}catch(e){$('backupStatus').textContent='失敗：'+e.message}finally{b.disabled=false}};
+$('restoreFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;$('backupStatus').textContent='復元中…';try{const d=JSON.parse(await f.text());if(!Array.isArray(d.records))throw Error('バックアップ形式が違います');for(const f of (d.folders||[]))await putFolder(f);for(const r of d.records){r.photos=(r.photos||[]).map(p=>{const x={...p,blob:dataBlob(p.data)};delete x.data;return x});await put(r)}await render();$('backupStatus').textContent=`${d.records.length}件を復元しました。同じIDの記録は上書きされます。`}catch(err){$('backupStatus').textContent='復元できません：'+err.message}e.target.value=''};
 openDB().then(render).catch(e=>$('records').textContent='保存領域を開けません：'+e.message);
 </script>
 </body></html>
